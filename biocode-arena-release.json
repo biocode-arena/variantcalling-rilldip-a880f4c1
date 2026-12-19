@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "a880f4c150184f8ab156ad6307fc12c144c0df2efd399cf9feb761d7b2acfeb9",
+  "bench": "variantcalling",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.178.0",
+    "context": "none",
+    "development_id": "20261219T071052643608_variantcalling_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "530f04ccd597cb20c800c65719c9d8c52bc8d61b61fc0b42ee540a97cbe88566",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "de29b68b99a692c0865d4733149239c0cb099c06694b19f5acdbdaa296b159a1",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "RillDip"
+}
